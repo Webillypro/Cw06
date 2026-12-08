@@ -1,0 +1,17 @@
+.App {
+    text-align: center;
+    padding: 20px;
+}
+
+.counter {
+    margin: 20px 0;
+}
+
+.filter-list input {
+    margin-right: 10px;
+}
+
+.filter-list ul {
+    list-style: none;
+    padding: 0;
+}
